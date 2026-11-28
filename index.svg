@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" viewBox="0 0 1440 900" width="100%" height="100%" role="img" aria-label="Chromium launcher">
+  <title>Chromium Launcher</title>
+  <foreignObject x="0" y="0" width="1440" height="900">
+    <xhtml:div xmlns="http://www.w3.org/1999/xhtml" id="app">
+      <xhtml:style>
+        *{box-sizing:border-box}html,body,#app{margin:0;width:100%;height:100%;min-height:100%;font-family:Inter,ui-sans-serif,system-ui,Arial,sans-serif;background:#080a0e;color:#f3f5f8}body{overflow:hidden}
+        #app{height:100vh;min-height:620px;display:flex;flex-direction:column;background:radial-gradient(ellipse at 75% 0%,#1b2635 0,transparent 38%),linear-gradient(145deg,#0b0e13,#080a0e 65%)}
+        header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #ffffff13;background:#0a0d12b8;backdrop-filter:blur(18px)}
+        .brand{display:flex;align-items:center;gap:13px;font-weight:800;letter-spacing:.12em}.mark{width:34px;height:34px;border:1px solid #b8c6d8;border-radius:11px;display:grid;place-items:center;color:#dce7f4;font-size:19px;box-shadow:0 0 24px #a8c8ff22}
+        .status{font-size:12px;color:#8492a4;letter-spacing:.08em}.layout{display:grid;grid-template-columns:270px 1fr;gap:34px;padding:42px 5vw;flex:1;min-height:0}
+        aside{border-right:1px solid #ffffff12;padding-right:25px}.eyebrow{font-size:10px;letter-spacing:.2em;color:#8493a5;font-weight:700;margin:8px 0 17px}.nav{display:flex;flex-direction:column;gap:8px}.nav button,.version{border:1px solid transparent;background:transparent;color:#aab5c3;text-align:left;padding:13px 14px;border-radius:12px;cursor:pointer;font:inherit;transition:.2s}.nav button:hover,.nav button.active{background:#ffffff0b;border-color:#ffffff18;color:#fff}
+        main{min-width:0;overflow:auto;padding:0 5px 24px}.hero{padding:5px 0 27px;border-bottom:1px solid #ffffff14;margin-bottom:28px}.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff1c;border-radius:99px;padding:7px 11px;color:#b7c5d6;font-size:11px;letter-spacing:.08em}.dot{width:6px;height:6px;background:#9fc7ff;border-radius:50%;box-shadow:0 0 12px #9fc7ff}.hero h1{font-size:clamp(32px,4vw,54px);letter-spacing:-.055em;line-height:1.02;margin:19px 0 12px}.hero p{color:#9ba8b7;max-width:650px;line-height:1.65;margin:0;font-size:14px}
+        .section-head{display:flex;justify-content:space-between;align-items:center;margin:25px 0 15px}.section-head h2{font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin:0;color:#d9e1eb}.section-head span{font-size:11px;color:#778596}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.card{position:relative;min-height:145px;padding:19px;border:1px solid #ffffff16;border-radius:16px;background:linear-gradient(145deg,#ffffff0b,#ffffff04);cursor:pointer;text-align:left;color:inherit;transition:transform .2s,border-color .2s,background .2s}.card:hover{transform:translateY(-3px);border-color:#9eb9d755;background:#ffffff0e}.card .symbol{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#c7d8ed13;border:1px solid #d6e5f41c;color:#dce9f7;font-size:17px}.card h3{margin:15px 0 5px;font-size:15px}.card p{margin:0;color:#8997a8;font-size:12px}.arrow{position:absolute;right:18px;top:20px;color:#8997a8}
+        .panel{display:none;position:fixed;inset:0;background:#05070bd9;backdrop-filter:blur(12px);z-index:5;padding:24px}.panel.show{display:flex;align-items:center;justify-content:center}.dialog{width:min(780px,100%);max-height:90vh;overflow:auto;border:1px solid #ffffff24;border-radius:20px;background:#10151d;padding:24px;box-shadow:0 30px 100px #0009}.dialog-top{display:flex;justify-content:space-between;align-items:center}.dialog h2{margin:0;font-size:19px}.close{background:#ffffff0d;border:1px solid #ffffff20;color:#fff;border-radius:10px;padding:9px 12px;cursor:pointer}.versions{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:20px}.version{border:1px solid #ffffff17;background:#ffffff07}.version:hover{border-color:#a8c7ed88;background:#ffffff11;color:#fff}.version b{display:block;font-size:13px;margin-bottom:5px}.version small{color:#8290a1}
+        #game{display:none;position:fixed;inset:0;background:#05070b;z-index:10}#game.show{display:block}#game iframe{width:100%;height:100%;border:0;background:#05070b}.gamebar{position:absolute;top:12px;right:14px;z-index:2;display:flex;gap:8px}.gamebar button{background:#111923e8;border:1px solid #ffffff24;color:#fff;border-radius:10px;padding:9px 12px;cursor:pointer}
+        footer{padding:14px 5vw;border-top:1px solid #ffffff12;color:#687687;font-size:11px;display:flex;justify-content:space-between}
+        @media(max-width:760px){header{padding:0 20px}.layout{display:block;padding:25px 20px}.layout aside{display:none}.hero h1{font-size:38px}.grid{grid-template-columns:1fr 1fr}.card{min-height:130px;padding:14px}footer{padding:13px 20px}.status{display:none}}
+        @media(max-width:460px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}}
+      </xhtml:style>
+      <xhtml:header><xhtml:div class="brand"><xhtml:div class="mark">C</xhtml:div><xhtml:span>CHROMIUM</xhtml:span></xhtml:div><xhtml:div class="status">WEB CLIENT COLLECTION · CDN READY</xhtml:div></xhtml:header>
+      <xhtml:div class="layout">
+        <xhtml:aside><xhtml:div class="eyebrow">WORKSPACE</xhtml:div><xhtml:div class="nav"><xhtml:button class="active" id="homeNav">⌂　Overview</xhtml:button><xhtml:button id="newNav">◈　Chromium clients</xhtml:button><xhtml:button id="legacyNav">▦　1.21.11 versions</xhtml:button></xhtml:div><xhtml:div class="eyebrow" style="margin-top:38px">DELIVERY</xhtml:div><xhtml:p style="font-size:12px;color:#8391a1;line-height:1.7">Files are delivered directly from jsDelivr using your connected GitHub repository.</xhtml:p></xhtml:aside>
+        <xhtml:main>
+          <xhtml:section class="hero"><xhtml:div class="tag"><xhtml:span class="dot"></xhtml:span> SINGLE-FILE SVG LAUNCHER</xhtml:div><xhtml:h1>Your game.<xhtml:br/>Your version.</xhtml:h1><xhtml:p>Choose a Chromium build or one of the preserved 1.21.11 releases. The launcher interface is contained in this SVG; large client files are streamed separately from the repository CDN.</xhtml:p></xhtml:section>
+          <xhtml:div class="section-head"><xhtml:h2>Chromium clients</xhtml:h2><xhtml:span>3 BUILDS</xhtml:span></xhtml:div>
+          <xhtml:div class="grid">
+            <xhtml:button class="card" data-group="chromium"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">⚡</xhtml:span><xhtml:h3>Performance</xhtml:h3><xhtml:p>Optimized Chromium client</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-group="chromium"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">✧</xhtml:span><xhtml:h3>Shaders</xhtml:h3><xhtml:p>Chromium client with shaders</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-group="chromium"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">◉</xhtml:span><xhtml:h3>Vanilla</xhtml:h3><xhtml:p>Standard Chromium client</xhtml:p></xhtml:button>
+          </xhtml:div>
+          <xhtml:div class="section-head"><xhtml:h2>1.21.11 releases</xhtml:h2><xhtml:span>6 BUILDS</xhtml:span></xhtml:div>
+          <xhtml:div class="grid">
+            <xhtml:button class="card" data-file="1.21.11 v1.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">01</xhtml:span><xhtml:h3>Version 1</xhtml:h3><xhtml:p>Original release</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-file="1.21.11 v2.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">02</xhtml:span><xhtml:h3>Version 2</xhtml:h3><xhtml:p>Second release</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-file="1.21.11 v3.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">03</xhtml:span><xhtml:h3>Version 3</xhtml:h3><xhtml:p>Third release</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-file="1.21.11 v3 wispcraft.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">W</xhtml:span><xhtml:h3>V3 Wispcraft</xhtml:h3><xhtml:p>Wispcraft edition</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-file="1.21.11 v4.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">04</xhtml:span><xhtml:h3>Version 4</xhtml:h3><xhtml:p>Fourth release</xhtml:p></xhtml:button>
+            <xhtml:button class="card" data-file="1.21.11 v5.html"><xhtml:span class="arrow">↗</xhtml:span><xhtml:span class="symbol">05</xhtml:span><xhtml:h3>Version 5</xhtml:h3><xhtml:p>Latest preserved release</xhtml:p></xhtml:button>
+          </xhtml:div>
+        </xhtml:main>
+      </xhtml:div>
+      <xhtml:footer><xhtml:span>CHROMIUM LAUNCHER</xhtml:span><xhtml:span>Powered by GitHub · jsDelivr</xhtml:span></xhtml:footer>
+      <xhtml:div class="panel" id="panel"><xhtml:div class="dialog"><xhtml:div class="dialog-top"><xhtml:h2 id="dialogTitle">Select a build</xhtml:h2><xhtml:button class="close" id="closePanel">Close</xhtml:button></xhtml:div><xhtml:div class="versions" id="versions"></xhtml:div></xhtml:div></xhtml:div>
+      <xhtml:div id="game"><xhtml:div class="gamebar"><xhtml:button id="openNew">Open in new tab ↗</xhtml:button><xhtml:button id="exitGame">Back to launcher</xhtml:button></xhtml:div><xhtml:iframe id="client" allow="fullscreen; gamepad; clipboard-read; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></xhtml:iframe></xhtml:div>
+      <xhtml:script><![CDATA[
+        (function(){
+          const base='https://cdn.jsdelivr.net/gh/lostgemsy/itzpulsev2.github.io@main/';
+          const files={
+            chromium:[
+              {name:'Chromium Performance',file:'Chromium-Client-performance.html',note:'Optimized build'},
+              {name:'Chromium Shaders',file:'Chromium-Client-shaders.html',note:'Shaders build'},
+              {name:'Chromium Vanilla',file:'Chromium-Client-vanilla.html',note:'Standard build'}
+            ],
+            legacy:[
+              {name:'1.21.11 Version 1',file:'1.21.11 v1.html',note:'Original release'},
+              {name:'1.21.11 Version 2',file:'1.21.11 v2.html',note:'Second release'},
+              {name:'1.21.11 Version 3',file:'1.21.11 v3.html',note:'Third release'},
+              {name:'1.21.11 V3 Wispcraft',file:'1.21.11 v3 wispcraft.html',note:'Wispcraft edition'},
+              {name:'1.21.11 Version 4',file:'1.21.11 v4.html',note:'Fourth release'},
+              {name:'1.21.11 Version 5',file:'1.21.11 v5.html',note:'Latest preserved release'}
+            ]
+          };
+          const panel=document.getElementById('panel'),list=document.getElementById('versions'),game=document.getElementById('game'),frame=document.getElementById('client');
+          let activeUrl='';
+          function url(file){return base+encodeURIComponent(file).replace(/%2F/g,'/').replace(/%20/g,'%20')}
+          function show(which){document.getElementById('dialogTitle').textContent=which==='chromium'?'Chromium clients':'1.21.11 versions';list.innerHTML='';files[which].forEach(item=>{const b=document.createElement('button');b.className='version';b.innerHTML='<b></b><small></small>';b.querySelector('b').textContent=item.name;b.querySelector('small').textContent=item.note;b.addEventListener('click',()=>launch(item.file));list.appendChild(b)});panel.classList.add('show')}
+          function launch(file){activeUrl=url(file);panel.classList.remove('show');frame.src=activeUrl;game.classList.add('show')}
+          document.querySelectorAll('[data-group="chromium"]').forEach((el,i)=>el.addEventListener('click',()=>launch(files.chromium[i].file)));
+          document.querySelectorAll('[data-file]').forEach(el=>el.addEventListener('click',()=>launch(el.dataset.file)));
+          document.getElementById('newNav').addEventListener('click',()=>show('chromium'));
+          document.getElementById('legacyNav').addEventListener('click',()=>show('legacy'));
+          document.getElementById('homeNav').addEventListener('click',()=>{panel.classList.remove('show');game.classList.remove('show');frame.src='about:blank'});
+          document.getElementById('closePanel').addEventListener('click',()=>panel.classList.remove('show'));
+          document.getElementById('exitGame').addEventListener('click',()=>{game.classList.remove('show');frame.src='about:blank'});
+          document.getElementById('openNew').addEventListener('click',()=>{if(activeUrl)window.open(activeUrl,'_blank','noopener')});
+          panel.addEventListener('click',e=>{if(e.target===panel)panel.classList.remove('show')});
+        })();
+      ]]></xhtml:script>
+    </xhtml:div>
+  </foreignObject>
+</svg>
